@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "lite": {
-    "latest": "1.0.9",
+    "latest": "1.0.10",
     "url": "https://booth.pm/ja/items/8641390"
   },
   "pro": {
-    "latest": "2.1.1",
+    "latest": "2.1.2",
     "minimumLite": "1.0.8",
     "url": "https://booth.pm/ja/items/8641390"
   }
